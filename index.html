@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eventx — Inspire 2025</title>
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Custom Styles -->
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    html { scroll-behavior: smooth; }
+    .error-text {
+      @apply text-red-500 text-sm mt-1;
+    }
+    input.border-red-500 {
+      @apply border-red-500;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+
+  <!-- Header / Navbar -->
+  <header class="fixed top-0 left-0 right-0 z-30 bg-white shadow-md dark:bg-gray-800 transition-colors duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <div>
+          <a href="#" class="text-2xl font-bold text-indigo-600 dark:text-indigo-400">Eventx</a>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex space-x-8 items-center">
+          <a href="#about" class="text-gray-700 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition">About</a>
+          <a href="#speakers" class="text-gray-700 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition">Speakers</a>
+          <a href="#schedule" class="text-gray-700 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition">Schedule</a>
+          <a href="#register" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 hover:text-yellow-300 transition font-medium">Register</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden text-gray-700 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden absolute top-16 right-0 w-full bg-white dark:bg-gray-800 shadow-md md:hidden z-40">
+          <div class="flex flex-col p-4 space-y-2">
+            <a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-700 rounded">About</a>
+            <a href="#speakers" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-700 rounded">Speakers</a>
+            <a href="#schedule" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-700 rounded">Schedule</a>
+            <a href="#register" class="block px-4 py-2 bg-indigo-600 text-white rounded-lg text-center hover:bg-indigo-700 hover:text-yellow-300 transition font-medium">Register</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white pt-32 pb-24 min-h-screen flex items-center">
+    <div class="max-w-4xl mx-auto text-center px-4">
+      <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-6 leading-tight">Ignite Your Creativity at <span class="block">Inspire 2025</span></h1>
+      <p class="text-lg sm:text-xl mb-8 max-w-2xl mx-auto">Join visionaries and innovators for a two-day celebration of ideas, tech, and art.</p>
+      <a href="#register" class="inline-block px-8 py-4 text-lg font-semibold bg-white text-indigo-700 rounded-full shadow-lg hover:bg-gray-100 transform hover:-translate-y-1 transition">Reserve Your Seat</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="pt-24 pb-20 bg-white dark:bg-gray-900">
+    <div class="max-w-4xl mx-auto text-center px-4">
+      <h2 class="text-4xl font-bold mb-6">About the Event</h2>
+      <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+        Inspire 2025 is a premier conference bringing together creators, developers, and entrepreneurs to explore cutting-edge ideas and transformative technologies.
+      </p>
+    </div>
+  </section>
+
+  <!-- Highlights Section -->
+  <section id="highlights" class="py-20 bg-slate-800 text-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-12 text-center">Event Highlights</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Highlight 1 -->
+        <div class="bg-slate-700 rounded-lg shadow-lg p-8 flex flex-col items-center text-center transition-transform hover:-translate-y-2">
+          <img src="https://cdn.iconscout.com/icon/premium/png-256-thumb/time-icon-svg-download-png-5144573.png?f=webp&w=64" alt="Keynote Talks" class="w-16 h-16 mb-4">
+          <h3 class="text-2xl font-semibold mb-3">Keynote Talks</h3>
+          <p class="text-gray-300">Hear from industry leaders shaping tomorrow’s world.</p>
+        </div>
+        <!-- Highlight 2 -->
+        <div class="bg-slate-700 rounded-lg shadow-lg p-8 flex flex-col items-center text-center transition-transform hover:-translate-y-2">
+          <img src="https://cdn.iconscout.com/icon/premium/png-256-thumb/workshop-icon-download-in-svg-png-gif-file-formats--business-presentation-seminar-training-upskill-pack-icons-12191899.png?f=webp&w=64" alt="Hands-on Workshops" class="w-16 h-16 mb-4">
+          <h3 class="text-2xl font-semibold mb-3">Hands-on Workshops</h3>
+          <p class="text-gray-300">Gain practical skills with expert-led sessions.</p>
+        </div>
+        <!-- Highlight 3 -->
+        <div class="bg-slate-700 rounded-lg shadow-lg p-8 flex flex-col items-center text-center transition-transform hover:-translate-y-2">
+          <img src="https://cdn-icons-png.freepik.com/256/7237/7237403.png?semt=ais_white_label" alt="Networking" class="w-16 h-16 mb-4">
+          <h3 class="text-2xl font-semibold mb-3">Networking</h3>
+          <p class="text-gray-300">Connect with peers and potential collaborators.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section id="schedule" class="py-20 bg-slate-700 text-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-12 text-center">Event Schedule</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Day 1 -->
+        <div class="bg-slate-800 rounded-lg shadow-lg p-8 relative">
+          <span class="absolute top-4 right-4 bg-indigo-600 text-white px-3 py-1 rounded-full text-sm font-semibold">10:00 AM – 5:00 PM</span>
+          <h3 class="text-2xl font-semibold mb-4">Day 1</h3>
+          <h4 class="text-xl font-bold mt-6 mb-2">Vision and Innovation</h4>
+          <p class="text-gray-300">Keynote speeches, product showcases, and panel discussions.</p>
+        </div>
+        <!-- Day 2 -->
+        <div class="bg-slate-800 rounded-lg shadow-lg p-8 relative">
+          <span class="absolute top-4 right-4 bg-indigo-600 text-white px-3 py-1 rounded-full text-sm font-semibold">10:00 AM – 4:00 PM</span>
+          <h3 class="text-2xl font-semibold mb-4">Day 2</h3>
+          <h4 class="text-xl font-bold mt-6 mb-2">Workshops & Networking</h4>
+          <p class="text-gray-300">Interactive workshops and structured networking sessions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Register Section -->
+  <section id="register" class="py-24 bg-blue-800 text-white">
+    <div class="max-w-2xl mx-auto px-4 text-center">
+      <h2 class="text-4xl font-bold mb-10">Reserve Your Spot</h2>
+      <form class="space-y-5">
+        <input type="text" placeholder="Full Name" required class="w-full px-5 py-4 rounded-lg bg-white text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition" />
+        <input type="email" placeholder="Email Address" required class="w-full px-5 py-4 rounded-lg bg-white text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition" />
+        <button type="submit" class="w-full px-6 py-4 rounded-lg bg-indigo-600 text-white font-bold hover:bg-indigo-700 transform hover:-translate-y-1 transition">Register Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8 text-center">
+    <p class="text-gray-400">&copy; 2025 Eventx. All rights reserved.</p>
+  </footer>
+
+  <!-- Single JS File -->
+  <script src="script.js"></script>
+</body>
+</html>
